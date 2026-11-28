@@ -475,7 +475,7 @@ function App() {
               />
               <span className="portrait-index">PORTRAIT / 2026</span>
             </div>
-            <div className="portrait-caption"><span>JANNATUL FARDUSI</span><span>BANASREE, DHAKA</span></div>
+            <div className="portrait-caption"><span>JANNATUL FARDUSI</span><span>BANASREE, DHAKA, BANGLADESH</span></div>
           </Reveal>
         </section>
 
@@ -523,7 +523,7 @@ function App() {
       <footer className="site-footer">
         <div className="page-wrap footer-inner">
           <a className="brand-mark footer-mark" href="#top" aria-label="Back to top">JANNATUL FARDUSI<span>.</span></a>
-          <span className="copyright">© 2022 – 2026 Jannatul Fardusi. All rights reserved.</span>
+          <span className="copyright">© 2021 – 2026 Jannatul Fardusi. All rights reserved.</span>
           <div className="footer-right">
             <div className="footer-socials">{socialLinks.map(({ label, href, icon: Icon }) => <a href={href} key={label} target="_blank" rel="noreferrer" aria-label={label}><Icon size={16} /></a>)}</div>
             <a className="back-top" href="#top">BACK TO TOP <ArrowUp size={14} /></a>
