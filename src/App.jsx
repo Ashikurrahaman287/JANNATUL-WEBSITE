@@ -114,7 +114,7 @@ const emails = ['jannat@spudblocks.com', 'jannat@undergraduatehub.com']
 const socialLinks = [
   { label: 'X', href: 'https://x.com/J_Ash_Ascendex', icon: AtSign },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jannatul-fardusi-642a97436/', icon: Linkedin },
-  { label: 'Instagram', href: 'https://instagram.com', icon: Instagram },
+  { label: 'Instagram', href: 'https://www.instagram.com/jannatul.fardusi.ash/', icon: Instagram },
 ]
 
 const spring = { type: 'spring', stiffness: 82, damping: 19 }
