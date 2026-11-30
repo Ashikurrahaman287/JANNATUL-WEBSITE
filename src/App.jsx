@@ -261,7 +261,7 @@ function App() {
               transition={{ ...spring, delay: 0.39 }}
             >
               <a className="button button-lime" href="#work">Explore the work <ArrowDownRight size={17} /></a>
-              <a className="button button-outline" href="https://instagram.com" target="_blank" rel="noreferrer">Instagram Reels <ArrowUpRight size={16} /></a>
+              <a className="button button-outline" href="https://www.instagram.com/jannatul.fardusi.ash/" target="_blank" rel="noreferrer">Instagram Reels <ArrowUpRight size={16} /></a>
             </motion.div>
             <motion.div
               className="hero-location"
